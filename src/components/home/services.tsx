@@ -12,7 +12,7 @@ interface ServicesProps {
 export default function Services({ services, locale }: ServicesProps) {
   const copy = getCopy(locale);
   return (
-    <GridContainer className="mx-4 py-12 bg-white text-plot">
+    <GridContainer className="mx-4 py-12 bg-plot text-white">
       <ScrollReveal className="col-span-full">
         <h2 className="text-center text-3xl md:text-5xl font-bold uppercase">
           {copy.whatWeDo}

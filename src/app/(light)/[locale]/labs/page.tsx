@@ -41,7 +41,7 @@ export default async function LabsPage({ params }: Props) {
             <h1 className="text-6xl font-bold uppercase md:text-9xl">
               AM25 {copy.labs}
             </h1>
-            <p className="mt-4 text-3xl text-neutral-400 group-data-[variant=default]:text-white md:text-4xl">
+            <p className="mt-4 text-3xl md:text-4xl text-muted-foreground">
               {labs.quote}
             </p>
           </ScrollReveal>

@@ -16,7 +16,7 @@ export default function WorkBackLink({
   const isNotesDestination = destination === "notes";
 
   return (
-    <GridContainer className="mb-4">
+    <GridContainer className="mb-0">
       <ScrollReveal className="col-span-full">
         <ContentNavigation
           href={withLocale(locale, isNotesDestination ? "/notes" : "/work")}

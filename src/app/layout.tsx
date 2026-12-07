@@ -33,29 +33,7 @@ export default function RootLayout({
           ></script>
         )}
       </head>
-      <body
-        className={cn(
-          martian.className,
-          "bg-plot antialiased",
-          "has-[>[data-variant=default]]:[--background:var(--color-plot)] has-[>[data-variant=default]]:[--foreground:#ffffff]",
-          "has-[>[data-variant=default]]:[--card:var(--color-plot)] has-[>[data-variant=default]]:[--card-foreground:#ffffff]",
-          "has-[>[data-variant=default]]:[--popover:var(--color-plot)] has-[>[data-variant=default]]:[--popover-foreground:#ffffff]",
-          "has-[>[data-variant=default]]:[--primary:var(--color-plot)] has-[>[data-variant=default]]:[--primary-foreground:#ffffff]",
-          "has-[>[data-variant=default]]:[--secondary:var(--color-plot)] has-[>[data-variant=default]]:[--secondary-foreground:#ffffff]",
-          "has-[>[data-variant=default]]:[--muted:var(--color-plot)] has-[>[data-variant=default]]:[--muted-foreground:#ffffff]",
-          "has-[>[data-variant=default]]:[--accent:#ffffff] has-[>[data-variant=default]]:[--accent-foreground:var(--color-plot)]",
-          "has-[>[data-variant=default]]:[--border:#ffffff] has-[>[data-variant=default]]:[--input:#ffffff] has-[>[data-variant=default]]:[--ring:#ffffff]",
-          "has-[>[data-variant=default]]:[--destructive:#ffffff] has-[>[data-variant=default]]:[--destructive-foreground:#ffffff]",
-          "has-[>[data-variant=light]]:bg-white has-[>[data-variant=light]]:[--background:#ffffff] has-[>[data-variant=light]]:[--foreground:var(--color-plot)]",
-          "has-[>[data-variant=light]]:[--card:#ffffff] has-[>[data-variant=light]]:[--card-foreground:var(--color-plot)]",
-          "has-[>[data-variant=light]]:[--popover:#ffffff] has-[>[data-variant=light]]:[--popover-foreground:var(--color-plot)]",
-          "has-[>[data-variant=light]]:[--primary:#ffffff] has-[>[data-variant=light]]:[--primary-foreground:var(--color-plot)]",
-          "has-[>[data-variant=light]]:[--secondary:oklch(0.96_0_0)] has-[>[data-variant=light]]:[--secondary-foreground:var(--color-plot)]",
-          "has-[>[data-variant=light]]:[--muted:oklch(0.96_0_0)] has-[>[data-variant=light]]:[--muted-foreground:var(--color-plot)]",
-          "has-[>[data-variant=light]]:[--accent:var(--color-plot)] has-[>[data-variant=light]]:[--accent-foreground:#ffffff]",
-          "has-[>[data-variant=light]]:[--border:var(--color-plot)] has-[>[data-variant=light]]:[--input:var(--color-plot)] has-[>[data-variant=light]]:[--ring:var(--color-plot)]",
-        )}
-      >
+      <body className={cn(martian.className, "antialiased")}>
         {children}
       </body>
     </html>

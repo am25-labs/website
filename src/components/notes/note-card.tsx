@@ -34,7 +34,7 @@ export default function NoteCard({
       title={title}
       className="group/card block h-full"
     >
-      <Card className="h-full gap-0 overflow-hidden bg-plot p-0 text-white">
+      <Card className="h-full gap-0 overflow-hidden p-0">
         {showCover && cover ? (
           <>
             <div className="aspect-[5/4] shrink-0 overflow-hidden">

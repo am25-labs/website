@@ -233,7 +233,7 @@ export default function ContactForm({ mode, locale }: ContactFormProps) {
   return (
     <form onSubmit={handleSubmit}>
       <ScrollReveal>
-        <Card className="gap-6 overflow-hidden rounded-2xl border-foreground/10 group-data-[variant=default]:border-white bg-card py-6 text-sm text-card-foreground shadow-none ring-0 group-data-[variant=light]:bg-white group-data-[variant=light]:text-plot">
+        <Card className="gap-6 overflow-hidden rounded-2xl border-border bg-card py-6 text-sm text-card-foreground shadow-none ring-0">
           <div className="px-6">
             <FieldSet>
               <div className="flex flex-col gap-2">
@@ -381,7 +381,7 @@ export default function ContactForm({ mode, locale }: ContactFormProps) {
             <Button
               type="submit"
               size="lg"
-              className="border border-white! bg-white! text-plot! font-bold uppercase hover:border-white! hover:bg-plot! hover:text-white!"
+              className="border border-border font-bold uppercase hover:bg-accent hover:text-accent-foreground"
               disabled={isSubmitting}
             >
               <SendIcon />
@@ -391,7 +391,7 @@ export default function ContactForm({ mode, locale }: ContactFormProps) {
               type="button"
               variant="outline"
               size="lg"
-              className="border border-plot! bg-plot! text-white! font-bold uppercase hover:border-white! hover:bg-plot! hover:text-white!"
+              className="border border-border bg-accent font-bold uppercase text-accent-foreground hover:bg-background hover:text-foreground"
               onClick={resetForm}
               disabled={isSubmitting}
             >

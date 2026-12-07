@@ -44,10 +44,8 @@ export default function PodcastEpisodes({
               key={ep.guid}
               onClick={() => handleEpisodeClick(ep)}
               className={clsx(
-                "cursor-pointer p-3 hover:bg-white hover:text-plot hover:[--muted-foreground:var(--color-plot)] hover:[--border:var(--color-plot)]",
-                isActive &&
-                  "bg-white text-plot [--muted-foreground:var(--color-plot)] [--border:var(--color-plot)]",
-                "flex items-center gap-5",
+                "flex cursor-pointer items-center gap-5 p-3",
+                isActive ? "bg-plot-soft" : "hover:bg-plot/10",
               )}
             >
               <div className="relative w-16 h-16 shrink-0 overflow-hidden">

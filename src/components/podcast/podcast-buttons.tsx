@@ -32,7 +32,7 @@ export default function PodcastButtons({
       rel="noopener noreferrer"
       className={clsx(
         "inline-flex items-center justify-center gap-2 p-3 rounded-full",
-        "w-full border border-white bg-plot text-white text-sm font-bold uppercase hover:border-white hover:bg-white hover:text-plot",
+        "w-full border border-border bg-background text-sm font-bold uppercase text-foreground hover:bg-accent hover:text-accent-foreground",
       )}
     >
       {icons[platform]}

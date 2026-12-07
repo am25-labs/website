@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { ChevronLeftIcon } from "lucide-react";
-import { BannerPoweredBy, bannerLayoutClasses } from "@/components/powered-by";
+import { BannerPoweredBy, navigationLinkClasses } from "@/components/powered-by";
 import { Separator } from "@/components/ui/separator";
+
+const horizontalSeparatorClasses =
+  "relative left-1/2 -translate-x-1/2 data-[orientation=horizontal]:w-screen";
 
 interface ContentNavigationProps {
   href: string;
@@ -12,18 +15,21 @@ interface ContentNavigationProps {
 export default function ContentNavigation({ href, label, plankLabel }: ContentNavigationProps) {
   return (
     <div className="pt-4">
-      <Separator className="relative left-1/2 mb-4 data-[orientation=horizontal]:w-screen -translate-x-1/2" />
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <Link href={href} className={`${bannerLayoutClasses} text-center transition-colors hover:bg-white/20 group-data-[variant=light]:hover:bg-plot-soft`}>
-          <span className="text-sm font-bold uppercase tracking-widest">{label}</span>
+      <Separator className={horizontalSeparatorClasses} />
+      <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_1px_minmax(0,1fr)] gap-4 py-4">
+        <Link href={href} className={navigationLinkClasses}>
+          <span>{label}</span>
           <ChevronLeftIcon className="size-10" aria-hidden="true" />
         </Link>
+        <Separator className={`${horizontalSeparatorClasses} md:hidden`} />
+        <Separator
+          orientation="vertical"
+          className="-my-4 hidden md:block data-[orientation=vertical]:h-auto"
+        />
         <BannerPoweredBy
           logoSrc="/plank-logo-w.svg"
-          logoAlt="Plank CMS"
           label={plankLabel}
           link="https://plank-cms.com"
-          mode="dark"
         />
       </div>
     </div>

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import PageShell from "@/components/page-shell";
 import { isLocale, locales } from "@/lib/i18n";
 import { getBaseMetadata } from "@/lib/metadata";
 
@@ -24,5 +25,5 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  return children;
+  return <PageShell locale={locale}>{children}</PageShell>;
 }

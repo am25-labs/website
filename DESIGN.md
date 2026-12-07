@@ -3,14 +3,14 @@ version: "alpha"
 name: AM25 Website
 description: "Public AM25 marketing, work, notes, contact, and Content Hub landing pages"
 colors:
-  primary: "oklch(0.985 0 0)"
-  primary-foreground: "oklch(0.205 0 0)"
-  background: "#0047D7"
-  foreground: "#ffffff"
-  accent: "#0047D7"
-  muted: "oklch(0.269 0 0)"
-  muted-foreground: "oklch(0.708 0 0)"
-  border: "oklch(0.269 0 0)"
+  primary: "#ffffff"
+  primary-foreground: "#0000f2"
+  background: "#ffffff"
+  foreground: "#0000f2"
+  accent: "#0000f2"
+  muted: "oklch(0.96 0 0)"
+  muted-foreground: "#0000f2"
+  border: "#0000f2"
   destructive: "oklch(0.396 0.141 25.723)"
 typography:
   ui:
@@ -53,17 +53,17 @@ components:
 
 ## Overview
 
-The public AM25 website is an editorial and portfolio surface: typographic, high-contrast, sparse, and unapologetically direct. It uses an plot blue default canvas with oversized uppercase Martian Mono, generous empty space, and white for external-link and icon emphasis. The work, images, and words carry the visual texture; the interface stays flat and exact.
+The public AM25 website is a typographic, high-contrast editorial and portfolio surface. It uses a white canvas with oversized uppercase Martian Mono, generous empty space, and Plot blue text and icons.
 
 ## Colors
 
-The default theme is plot blue with white text, logos, icons, borders, and separators. The default and light variants are applied at the page-layout level: light becomes a white canvas with plot blue text, logos, icons, borders, and separators. Preserve those semantic variants rather than introducing page-local colors. plot blue (`#0047D7`, `plot`) is the shared brand signal and the light theme ink on white. Supporting UI follows the page palette; states use icons and subtle surface changes.
+The light theme uses a white canvas with Plot blue (`#0000f2`, `plot`) text, logos, icons, borders, and separators. Use the shared theme tokens for surfaces and controls. Use icons and subtle surface changes for interaction states.
 
 | Role            | Token              | Use                                                            |
 | --------------- | ------------------ | -------------------------------------------------------------- |
-| Default canvas  | `background`       | plot blue marketing and editorial pages                        |
+| Default canvas  | `background`       | White marketing and editorial pages                            |
 | Default ink     | `foreground`       | Primary text and imagery framing                               |
-| plot blue       | `plot`             | Light theme content and structure, external-link/icon emphasis |
+| Plot blue       | `plot`             | Light theme content and structure, external-link/icon emphasis |
 | Quiet surface   | `muted`            | Secondary control state and restrained contrast                |
 | Supporting text | `muted-foreground` | Descriptions and metadata                                      |
 | Structure       | `border`           | Minimal form, card, and control separation                     |
@@ -87,10 +87,10 @@ Keep interface geometry square (`0px`) whenever feature code controls it. Existi
 
 ## Components
 
-Use the existing radix-vega shadcn components, header, mobile menu, grid helpers, hero, work cards, content blocks, and contact components. The header is fixed, plot blue by default, and flips to white with the light page variant. Navigation items are uppercase and underlined on hover; external links include the existing arrow treatment. Buttons and controls should be compact, flat, and subordinate to page content. Content cards, galleries, and CMS-rendered blocks need clear structure without shadow or decorative chrome.
+Use the existing radix-vega shadcn components, header, mobile menu, grid helpers, hero, work cards, content blocks, and contact components. The header is fixed and white with Plot blue navigation. Navigation items are uppercase and underlined on hover. External links use the existing arrow treatment. Buttons and controls should be compact, flat, and subordinate to page content. Content cards, galleries, and CMS-rendered blocks need clear structure without shadow or decorative chrome.
 
 ## Do's and Don'ts
 
-Do make the typography, work, and editorial content the dominant experience. Do use default and light variants deliberately and consistently through the established layout wrappers. Do keep copy concise, high-contrast, and plainspoken.
+Do make the typography, work, and editorial content the dominant experience. Use the shared light layout for public pages. Keep copy concise, high-contrast, and plainspoken.
 
-Do not add gradients, shadows, glass, rounded feature UI, generic SaaS hero cards, or secondary brand colors. Do not make plot blue a random CTA fill on an plot blue page when it is not part of the existing component. Do not dilute the headline scale with several competing display styles.
+Do not add gradients, shadows, glass, rounded feature UI, generic SaaS hero cards, or secondary brand colors. Do not dilute the headline scale with several competing display styles.
