@@ -70,7 +70,7 @@ function ProjectDialog({
               <img
                 src={project.icon.url}
                 alt={project.icon.alt ?? project.title}
-                className="h-full w-full object-contain p-8 group-data-[variant=light]:brightness-0"
+                className="h-full w-full object-contain p-8 [filter:url(#labs-project-logo-plot)]"
               />
             ) : (
               <span className="p-4 text-center text-2xl font-bold uppercase">
@@ -95,7 +95,7 @@ function ProjectDialog({
                 <img
                   src={project.icon.url}
                   alt=""
-                  className="size-full object-contain group-data-[variant=light]:brightness-0"
+                  className="size-full object-contain [filter:url(#labs-project-logo-plot)]"
                 />
               </div>
             ) : null}
@@ -204,6 +204,14 @@ export default function LabsProjectGrid({
 
   return (
     <div className="grid grid-cols-2 gap-4 md:grid-cols-6">
+      <svg width="0" height="0" className="absolute" aria-hidden="true">
+        <defs>
+          <filter id="labs-project-logo-plot" colorInterpolationFilters="sRGB">
+            <feFlood floodColor="var(--color-plot)" result="plot" />
+            <feComposite in="plot" in2="SourceAlpha" operator="in" />
+          </filter>
+        </defs>
+      </svg>
       {projects.map((project, index) => (
         <ScrollReveal
           className="col-span-1"
