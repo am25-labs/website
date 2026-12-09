@@ -43,7 +43,7 @@ export default function WorkGallery({
             delay={groupIndex * 0.1}
             key={groupIndex}
           >
-            <div className="aspect-[5/4] overflow-hidden md:aspect-auto">
+            <div className="aspect-square md:aspect-auto overflow-hidden">
               <Image
                 src={firstImage.url}
                 alt={firstImage.alt ?? ""}
@@ -58,7 +58,7 @@ export default function WorkGallery({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
                 {pair.map((image, i) => (
                   <div
-                    className="aspect-[5/4] overflow-hidden md:aspect-auto"
+                    className="aspect-square md:aspect-auto overflow-hidden"
                     key={image.id ?? i}
                   >
                     <Image
