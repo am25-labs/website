@@ -8,7 +8,9 @@ import LocaleSwitch from "@/components/locale-switch";
 import { withLocale, type Locale } from "@/lib/i18n";
 
 export default async function Header({ locale }: { locale: Locale }) {
-  const mainNav = await getMainNav({ locale });
+  const mainNav = (await getMainNav({ locale })).filter(
+    ({ href }) => !/^\/?(?:(?:en|es)\/)?podcast\/?(?:[?#]|$)/.test(href),
+  );
   const headerSocialItems = getHeaderSocialItems(locale);
 
   return (
