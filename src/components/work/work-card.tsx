@@ -13,26 +13,28 @@ export default function WorkCard({
   const isExternal = href.startsWith("https");
 
   return (
-    <Link
-      href={href}
-      target={isExternal ? "_blank" : undefined}
-      rel={isExternal ? "noopener" : undefined}
-      title={title}
-      className="group/card"
-    >
-      <Card className="aspect-4/5 overflow-hidden p-0">
-        {cover ? (
-          <img src={cover} alt={title} className="h-full w-full object-cover" />
-        ) : (
-          <div className="h-full w-full bg-muted-foreground/10" />
-        )}
-      </Card>
+    <>
+      <Link
+        href={href}
+        target={isExternal ? "_blank" : undefined}
+        rel={isExternal ? "noopener" : undefined}
+        title={title}
+        className="group/card pointer-events-none block"
+      >
+        <Card className="pointer-events-auto aspect-square overflow-hidden p-0">
+          {cover ? (
+            <img src={cover} alt={title} className="h-full w-full object-cover" />
+          ) : (
+            <div className="h-full w-full bg-muted-foreground/10" />
+          )}
+        </Card>
 
-      <p className="mt-2 text-xl font-bold uppercase group-hover/card:underline">
-        {title}
-      </p>
+        <p className="mt-2 text-xl font-bold uppercase group-hover/card:underline">
+          <span className="pointer-events-auto">{title}</span>
+        </p>
+      </Link>
 
-      <div className="mt-1 flex flex-col gap-1">
+      <div className="mt-1 flex flex-col items-start gap-1">
         <span className="text-xs text-muted-foreground group-data-[variant=light]:text-plot">
           {category}
         </span>
@@ -42,6 +44,6 @@ export default function WorkCard({
           </span>
         ) : null}
       </div>
-    </Link>
+    </>
   );
 }

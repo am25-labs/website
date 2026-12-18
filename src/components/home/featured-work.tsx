@@ -9,7 +9,7 @@ import { getCopy, withLocale, type Locale } from "@/lib/i18n";
 export default async function FeaturedWork({ locale }: { locale: Locale }) {
   const copy = getCopy(locale);
   const { data } = await getWorks({ onlyFeatured: true, locale });
-  const works = data.slice(0, 4);
+  const works = data.slice(0, 2);
 
   return (
     <>
@@ -30,10 +30,9 @@ export default async function FeaturedWork({ locale }: { locale: Locale }) {
         </ScrollReveal>
       </GridContainer>
 
-      <GridContainer>
+      <GridContainer className="grid-cols-1 md:grid-cols-2">
         {works.map((work, index) => (
           <ScrollReveal
-            className="col-span-2"
             delay={index * 0.12}
             direction={index % 2 === 0 ? "left" : "right"}
             key={work.id}

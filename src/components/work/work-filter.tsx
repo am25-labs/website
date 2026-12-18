@@ -36,10 +36,9 @@ export default function WorkFilter({ works, locale }: CasesFilterProps) {
       }
     >
       {(filteredWorks) => (
-        <GridContainer className="mt-4">
+        <GridContainer className="mt-4 grid-cols-1 md:grid-cols-2">
           {filteredWorks.map((work, index) => (
             <ScrollReveal
-              className="col-span-2"
               delay={index * 0.1}
               direction={index % 2 === 0 ? "left" : "right"}
               key={work.id}
